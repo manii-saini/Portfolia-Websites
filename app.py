@@ -805,9 +805,9 @@ st.markdown(f"""
     }}
     
     // Start only if not in reduced motion
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {}
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {{}}
     typeWriter();
-}})();
+}});
 </script>
 """, unsafe_allow_html=True)
 
