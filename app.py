@@ -1,7 +1,6 @@
 import streamlit as st
 import json
 import base64
-import plotly.graph_objects as go
 from datetime import datetime
 
 # Page configuration
